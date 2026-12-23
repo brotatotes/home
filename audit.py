@@ -28,6 +28,8 @@ assert page.h1 == 1
 assert all(reference in page.ids for reference in page.refs)
 external_links = [link for link in page.links if link.startswith("http")]
 expected_links = {
+    "https://brotatotes.github.io/houselab/",
+    "https://brotatotes.github.io/wake-thief/",
     "https://brotatotes.github.io/beatpad/",
     "https://brotatotes.github.io/songbook/",
     "https://brotatotes.github.io/chord-explorer/",
